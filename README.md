@@ -14,15 +14,15 @@ x install edamame
 
 ## Code insight
 
-Total: **118,732** lines of code across **373** files in the top 5 languages.
+Total: **122,989** lines of code across **382** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 117,656 | 7,311 | 11,591 | 314 |
-| Sh | 721 | 167 | 114 | 3 |
+| Rust | 121,823 | 7,457 | 11,959 | 322 |
+| Sh | 809 | 199 | 122 | 3 |
 | Css | 224 | 95 | 57 | 1 |
-| Toml | 131 | 440 | 98 | 4 |
-| Markdown | 0 | 4,902 | 1,922 | 51 |
+| Toml | 133 | 445 | 100 | 4 |
+| Markdown | 0 | 5,020 | 1,969 | 52 |
 
 ## Source
 
@@ -31,51 +31,51 @@ Total: **118,732** lines of code across **373** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.1.8` (2026-11-20)
-- **Last commit**: 2026-11-20
+- **Latest**: `v0.1.9` (2026-12-06)
+- **Last commit**: 2026-12-05
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 153 · **Forks**: 7 · **Open issues**: 84 · **Contributors**: 6
+- **Stars**: 154 · **Forks**: 7 · **Open issues**: 84 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 14 · **Open PRs**: 4 · **Closed issues**: 71 · **Open issues**: 13 · **Commits**: 688
+- **Releases**: 10 · **Merged PRs**: 14 · **Open PRs**: 4 · **Closed issues**: 72 · **Open issues**: 12 · **Commits**: 711
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 3 | 3 | 9 | 2 | 32 |
-| last60d | 2026-10-06 | 3 | 8 | 4 | 30 | 4 | 94 |
-| 90d | 2026-09-06 | 5 | 11 | 4 | 43 | 5 | 158 |
-| last180d | 2026-06-08 | 9 | 14 | 4 | 71 | 13 | 398 |
-| 360d | 2025-12-10 | 9 | 14 | 4 | 71 | 13 | 661 |
-| last720d | 2024-12-15 | 9 | 14 | 4 | 71 | 13 | 688 |
+| 30d | 2026-11-06 | 2 | 3 | 3 | 9 | 1 | 0 |
+| last60d | 2026-10-07 | 4 | 8 | 4 | 23 | 3 | 0 |
+| 90d | 2026-09-07 | 6 | 11 | 4 | 43 | 4 | 0 |
+| last180d | 2026-06-09 | 10 | 14 | 4 | 72 | 12 | 0 |
+| 360d | 2025-12-11 | 10 | 14 | 4 | 72 | 12 | 0 |
+| last720d | 2024-12-16 | 10 | 14 | 4 | 72 | 12 | 711 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [dist-manifest.json](https://github.com/mijowi/edamame/releases/download/v0.1.8/dist-manifest.json) | 30.1 KiB | `other` |
-| [edamame-aarch64-apple-darwin.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-aarch64-apple-darwin.tar.xz) | 7.0 MiB | `native/darwin/arm64` |
-| [edamame-aarch64-apple-darwin.tar.xz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-aarch64-apple-darwin.tar.xz.sha256) | 103 B | `native/darwin/arm64` |
-| [edamame-aarch64-unknown-linux-gnu.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-aarch64-unknown-linux-gnu.tar.xz) | 7.6 MiB | `native/linux/arm64/glibc` |
-| [edamame-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-aarch64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/arm64/glibc` |
-| [edamame-installer.sh](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-installer.sh) | 60.4 KiB | `other` |
-| [edamame-x86_64-apple-darwin.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-x86_64-apple-darwin.tar.xz) | 7.6 MiB | `native/darwin/x64` |
-| [edamame-x86_64-apple-darwin.tar.xz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-x86_64-apple-darwin.tar.xz.sha256) | 102 B | `native/darwin/x64` |
-| [edamame-x86_64-pc-windows-msvc.zip](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-x86_64-pc-windows-msvc.zip) | 10.3 MiB | `native/win/x64` |
-| [edamame-x86_64-pc-windows-msvc.zip.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-x86_64-pc-windows-msvc.zip.sha256) | 102 B | `native/win/x64` |
-| [edamame-x86_64-unknown-linux-gnu.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-x86_64-unknown-linux-gnu.tar.xz) | 8.1 MiB | `native/linux/x64/glibc` |
-| [edamame-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-x86_64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/x64/glibc` |
-| [edamame-x86_64-unknown-linux-musl.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-x86_64-unknown-linux-musl.tar.xz) | 8.4 MiB | `native/linux/x64/musl` |
-| [edamame-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame-x86_64-unknown-linux-musl.tar.xz.sha256) | 108 B | `native/linux/x64/musl` |
-| [edamame.rb](https://github.com/mijowi/edamame/releases/download/v0.1.8/edamame.rb) | 2.4 KiB | `other` |
-| [sha256.sum](https://github.com/mijowi/edamame/releases/download/v0.1.8/sha256.sum) | 705 B | `other` |
-| [source.tar.gz](https://github.com/mijowi/edamame/releases/download/v0.1.8/source.tar.gz) | 2.2 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.8/source.tar.gz.sha256) | 81 B | `other` |
+| [dist-manifest.json](https://github.com/mijowi/edamame/releases/download/v0.1.9/dist-manifest.json) | 28.6 KiB | `other` |
+| [edamame-aarch64-apple-darwin.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-apple-darwin.tar.xz) | 7.0 MiB | `native/darwin/arm64` |
+| [edamame-aarch64-apple-darwin.tar.xz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-apple-darwin.tar.xz.sha256) | 103 B | `native/darwin/arm64` |
+| [edamame-aarch64-unknown-linux-gnu.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-unknown-linux-gnu.tar.xz) | 7.6 MiB | `native/linux/arm64/glibc` |
+| [edamame-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-unknown-linux-gnu.tar.xz.sha256) | 108 B | `native/linux/arm64/glibc` |
+| [edamame-installer.sh](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-installer.sh) | 60.4 KiB | `other` |
+| [edamame-x86_64-apple-darwin.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-apple-darwin.tar.xz) | 7.6 MiB | `native/darwin/x64` |
+| [edamame-x86_64-apple-darwin.tar.xz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-apple-darwin.tar.xz.sha256) | 102 B | `native/darwin/x64` |
+| [edamame-x86_64-pc-windows-msvc.zip](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-pc-windows-msvc.zip) | 10.4 MiB | `native/win/x64` |
+| [edamame-x86_64-pc-windows-msvc.zip.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-pc-windows-msvc.zip.sha256) | 102 B | `native/win/x64` |
+| [edamame-x86_64-unknown-linux-gnu.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-gnu.tar.xz) | 8.2 MiB | `native/linux/x64/glibc` |
+| [edamame-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/x64/glibc` |
+| [edamame-x86_64-unknown-linux-musl.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-musl.tar.xz) | 8.4 MiB | `native/linux/x64/musl` |
+| [edamame-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-musl.tar.xz.sha256) | 108 B | `native/linux/x64/musl` |
+| [edamame.rb](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame.rb) | 2.4 KiB | `other` |
+| [sha256.sum](https://github.com/mijowi/edamame/releases/download/v0.1.9/sha256.sum) | 705 B | `other` |
+| [source.tar.gz](https://github.com/mijowi/edamame/releases/download/v0.1.9/source.tar.gz) | 2.3 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/mijowi/edamame/releases/download/v0.1.9/source.tar.gz.sha256) | 81 B | `other` |
 
 ## Improve this data
 
@@ -86,4 +86,4 @@ Install metadata for edamame lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:18:32Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T09:08:07Z._
