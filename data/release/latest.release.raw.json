@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 7317900,
       "digest": "sha256:6c26b6108829025a6b4829d55ba26e66d48cc9745428ef28944cee16864bf745",
-      "download_count": 3,
+      "download_count": 15,
       "created_at": "2026-12-06T05:18:40Z",
       "updated_at": "2026-12-06T05:18:41Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-apple-darwin.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 8007516,
       "digest": "sha256:30c6dab1e15fd6c38a673d98c2bc75cf0703ca2dc760cca453ab613a07f719ab",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-06T05:18:40Z",
       "updated_at": "2026-12-06T05:18:41Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-unknown-linux-gnu.tar.xz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 61816,
       "digest": "sha256:1ca9f306d0940f7eb3660ddd9c4e0b28db7ecc4cf4bff08d9b2297f6d0f76e89",
-      "download_count": 2,
+      "download_count": 8,
       "created_at": "2026-12-06T05:18:41Z",
       "updated_at": "2026-12-06T05:18:41Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-installer.sh"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 10889458,
       "digest": "sha256:1b089cd790cb212dd45a70327f7e9b6026b8145d3064ae436be1dcf49bb3ca13",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-06T05:18:41Z",
       "updated_at": "2026-12-06T05:18:42Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-pc-windows-msvc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8552900,
       "digest": "sha256:033ec1f46e0f0adcc5807fbb2b50c81ec334a68532530fc65d64b85fc42b3204",
-      "download_count": 6,
+      "download_count": 27,
       "created_at": "2026-12-06T05:18:42Z",
       "updated_at": "2026-12-06T05:18:42Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-gnu.tar.xz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 8822812,
       "digest": "sha256:be709ab42e7a480e49a03b327a12ef1bcf41052ed8aea68250d40cfb5f98601a",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-06T05:18:42Z",
       "updated_at": "2026-12-06T05:18:42Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-musl.tar.xz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 2417611,
       "digest": "sha256:0ce81814d89fae05806c64ac9d0db33e6729105cce5acecbe2bab33a4d701c53",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-06T05:18:43Z",
       "updated_at": "2026-12-06T05:18:43Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/source.tar.gz"
@@ -687,5 +687,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/mijowi/edamame/tarball/v0.1.9",
   "zipball_url": "https://api.github.com/repos/mijowi/edamame/zipball/v0.1.9",
-  "body": "## Release Notes\n\n### Added\n\n- Collapsible `<details>` sections. A section expands or collapses with a click on the summary or closing `▴`, or `Ctrl-Space` while inside. Sections start collapsed unless they have the `open` attribute. **Expand/collapse all sections** added to the command palette.\n- Images, Mermaid diagrams and single `$$` formulas inside list items, quotes and footnotes render as pictures, as they do at the top level. Before, an image there showed as a placeholder and a diagram as its code.\n- edamame now follows percent-encoded file paths for links and images, such as `[notes](my%20notes.md)` or `file:///home/u/my%20file.pdf`, as GitHub does. A literal `%` or `?` in a file name must now be written `%25` or `%3F`.\n\n### Changed\n\n- Diff review highlights a run of changed words as one block, instead of word by word with gaps at the spaces between them.\n- Math: `\\tag{...}` labels are now set as text, as in KaTeX, so `\\tag{A}` is upright. Write math in a tag as `\\tag{$x^2$}` rather than `\\tag{x^2}`.\n\n### Fixed\n\n- A document nesting quotes or lists thousands of levels deep no longer crashes edamame. Nesting past 64 levels stops indenting further.\n- Math: automatic equation numbers of two or more digits now show every digit, `(10)` instead of `(1)`.\n- An external change to the open file is no longer missed when the operating system drops file-change events under heavy filesystem activity.\n- A pasted image whose file name contains `&`, ends in a space, or has a `\\` before punctuation is now linked to the right file.\n- On Linux, links to files and the buttons that open the config folder or an export now work when the file or folder name contains bytes that aren't valid text (UTF-8).\n\n### Security\n\n- edamame no longer opens a link or loads an image naming a file on another computer, such as `//server/share/notes.md`. On Windows, doing so offered that server your sign-in credentials.\n- Following a link that opens another app, such as `vscode://` or `smb://`, or a local file that isn't Markdown or an image, now asks first and shows the full link. Other web (`http:`, `https:`) and `mailto:` links open directly as before.\n\n## Install edamame 0.1.9\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-installer.sh | sh\n```\n\n### Install prebuilt binaries via Homebrew\n\n```sh\nbrew install mijowi/tap/edamame\n```\n\n## Download edamame 0.1.9\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [edamame-aarch64-apple-darwin.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-apple-darwin.tar.xz.sha256) |\n| [edamame-x86_64-apple-darwin.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-apple-darwin.tar.xz.sha256) |\n| [edamame-x86_64-pc-windows-msvc.zip](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-pc-windows-msvc.zip.sha256) |\n| [edamame-aarch64-unknown-linux-gnu.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-unknown-linux-gnu.tar.xz) | ARM64 Linux | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-unknown-linux-gnu.tar.xz.sha256) |\n| [edamame-x86_64-unknown-linux-gnu.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n| [edamame-x86_64-unknown-linux-musl.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-musl.tar.xz) | x64 MUSL Linux | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-musl.tar.xz.sha256) |\n\n\n"
+  "body": "## Release Notes\n\n### Added\n\n- Collapsible `<details>` sections. A section expands or collapses with a click on the summary or closing `▴`, or `Ctrl-Space` while inside. Sections start collapsed unless they have the `open` attribute. **Expand/collapse all sections** added to the command palette.\n- Images, Mermaid diagrams and single `$$` formulas inside list items, quotes and footnotes render as pictures, as they do at the top level. Before, an image there showed as a placeholder and a diagram as its code.\n- edamame now follows percent-encoded file paths for links and images, such as `[notes](my%20notes.md)` or `file:///home/u/my%20file.pdf`, as GitHub does. A literal `%` or `?` in a file name must now be written `%25` or `%3F`.\n\n### Changed\n\n- Diff review highlights a run of changed words as one block, instead of word by word with gaps at the spaces between them.\n- Math: `\\tag{...}` labels are now set as text, as in KaTeX, so `\\tag{A}` is upright. Write math in a tag as `\\tag{$x^2$}` rather than `\\tag{x^2}`.\n\n### Fixed\n\n- A document nesting quotes or lists thousands of levels deep no longer crashes edamame. Nesting past 64 levels stops indenting further.\n- Math: automatic equation numbers of two or more digits now show every digit, `(10)` instead of `(1)`.\n- An external change to the open file is no longer missed when the operating system drops file-change events under heavy filesystem activity.\n- A pasted image whose file name contains `&`, ends in a space, or has a `\\` before punctuation is now linked to the right file.\n- On Linux, links to files and the buttons that open the config folder or an export now work when the file or folder name contains bytes that aren't valid text (UTF-8).\n\n### Security\n\n- edamame no longer opens a link or loads an image naming a file on another computer, such as `//server/share/notes.md`. On Windows, doing so offered that server your sign-in credentials.\n- Following a link that opens another app, such as `vscode://` or `smb://`, or a local file that isn't Markdown or an image, now asks first and shows the full link. Other web (`http:`, `https:`) and `mailto:` links open directly as before.\n\n## Install edamame 0.1.9\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-installer.sh | sh\n```\n\n### Install prebuilt binaries via Homebrew\n\n```sh\nbrew install mijowi/tap/edamame\n```\n\n## Download edamame 0.1.9\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [edamame-aarch64-apple-darwin.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-apple-darwin.tar.xz.sha256) |\n| [edamame-x86_64-apple-darwin.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-apple-darwin.tar.xz.sha256) |\n| [edamame-x86_64-pc-windows-msvc.zip](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-pc-windows-msvc.zip) | x64 Windows | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-pc-windows-msvc.zip.sha256) |\n| [edamame-aarch64-unknown-linux-gnu.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-unknown-linux-gnu.tar.xz) | ARM64 Linux | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-unknown-linux-gnu.tar.xz.sha256) |\n| [edamame-x86_64-unknown-linux-gnu.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n| [edamame-x86_64-unknown-linux-musl.tar.xz](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-musl.tar.xz) | x64 MUSL Linux | [checksum](https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-musl.tar.xz.sha256) |\n\n\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/mijowi/edamame/releases/470922559/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
