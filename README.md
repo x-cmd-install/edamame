@@ -37,22 +37,22 @@ Total: **122,989** lines of code across **382** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 154 · **Forks**: 7 · **Open issues**: 84 · **Contributors**: 6
+- **Stars**: 155 · **Forks**: 7 · **Open issues**: 85 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 14 · **Open PRs**: 4 · **Closed issues**: 72 · **Open issues**: 12 · **Commits**: 711
+- **Releases**: 10 · **Merged PRs**: 14 · **Open PRs**: 4 · **Closed issues**: 72 · **Open issues**: 13 · **Commits**: 711
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 3 | 3 | 9 | 1 | 0 |
-| last60d | 2026-10-07 | 4 | 8 | 4 | 23 | 3 | 0 |
-| 90d | 2026-09-07 | 6 | 11 | 4 | 43 | 4 | 0 |
-| last180d | 2026-06-09 | 10 | 14 | 4 | 72 | 12 | 0 |
-| 360d | 2025-12-11 | 10 | 14 | 4 | 72 | 12 | 0 |
-| last720d | 2024-12-16 | 10 | 14 | 4 | 72 | 12 | 711 |
+| 30d | 2026-11-07 | 2 | 3 | 3 | 9 | 2 | 52 |
+| last60d | 2026-10-08 | 4 | 8 | 4 | 23 | 4 | 90 |
+| 90d | 2026-09-08 | 6 | 11 | 4 | 43 | 5 | 159 |
+| last180d | 2026-06-10 | 10 | 14 | 4 | 72 | 13 | 394 |
+| 360d | 2025-12-12 | 10 | 14 | 4 | 72 | 13 | 681 |
+| last720d | 2024-12-17 | 10 | 14 | 4 | 72 | 13 | 711 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for edamame lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:08:07Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:25:45Z._
