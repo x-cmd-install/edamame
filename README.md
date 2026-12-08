@@ -47,12 +47,12 @@ Total: **122,989** lines of code across **382** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 2 | 3 | 3 | 9 | 2 | 52 |
-| last60d | 2026-10-08 | 4 | 8 | 4 | 23 | 4 | 90 |
-| 90d | 2026-09-08 | 6 | 11 | 4 | 43 | 5 | 159 |
-| last180d | 2026-06-10 | 10 | 14 | 4 | 72 | 13 | 394 |
-| 360d | 2025-12-12 | 10 | 14 | 4 | 72 | 13 | 681 |
-| last720d | 2024-12-17 | 10 | 14 | 4 | 72 | 13 | 711 |
+| 30d | 2026-11-08 | 2 | 3 | 3 | 7 | 2 | 52 |
+| last60d | 2026-10-09 | 4 | 8 | 4 | 23 | 4 | 90 |
+| 90d | 2026-09-09 | 6 | 11 | 4 | 42 | 5 | 159 |
+| last180d | 2026-06-11 | 10 | 14 | 4 | 72 | 13 | 394 |
+| 360d | 2025-12-13 | 10 | 14 | 4 | 72 | 13 | 681 |
+| last720d | 2024-12-18 | 10 | 14 | 4 | 72 | 13 | 711 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for edamame lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:25:45Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:21:19Z._
