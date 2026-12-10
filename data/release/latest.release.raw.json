@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 29327,
       "digest": "sha256:c508787327993292cadf6f5d91b4603b21cba387cd5c5bba6e444289b12b1353",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-06T05:18:40Z",
       "updated_at": "2026-12-06T05:18:40Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/dist-manifest.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 7317900,
       "digest": "sha256:6c26b6108829025a6b4829d55ba26e66d48cc9745428ef28944cee16864bf745",
-      "download_count": 43,
+      "download_count": 45,
       "created_at": "2026-12-06T05:18:40Z",
       "updated_at": "2026-12-06T05:18:41Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-apple-darwin.tar.xz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 8007516,
       "digest": "sha256:30c6dab1e15fd6c38a673d98c2bc75cf0703ca2dc760cca453ab613a07f719ab",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-06T05:18:40Z",
       "updated_at": "2026-12-06T05:18:41Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-unknown-linux-gnu.tar.xz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:413c673635bddfbbb32bc395343fe61e5855e818e247d2d24aab91370cf0349d",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-06T05:18:40Z",
       "updated_at": "2026-12-06T05:18:40Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-aarch64-unknown-linux-gnu.tar.xz.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 61816,
       "digest": "sha256:1ca9f306d0940f7eb3660ddd9c4e0b28db7ecc4cf4bff08d9b2297f6d0f76e89",
-      "download_count": 11,
+      "download_count": 14,
       "created_at": "2026-12-06T05:18:41Z",
       "updated_at": "2026-12-06T05:18:41Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-installer.sh"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 10889458,
       "digest": "sha256:1b089cd790cb212dd45a70327f7e9b6026b8145d3064ae436be1dcf49bb3ca13",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-06T05:18:41Z",
       "updated_at": "2026-12-06T05:18:42Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-pc-windows-msvc.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:752f6f49ed1b4115a15b1fc0bada2751bcdd2969d7487d0ead8c0a603f6a20f3",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-06T05:18:41Z",
       "updated_at": "2026-12-06T05:18:42Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-pc-windows-msvc.zip.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8552900,
       "digest": "sha256:033ec1f46e0f0adcc5807fbb2b50c81ec334a68532530fc65d64b85fc42b3204",
-      "download_count": 48,
+      "download_count": 56,
       "created_at": "2026-12-06T05:18:42Z",
       "updated_at": "2026-12-06T05:18:42Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-gnu.tar.xz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:9481181c9e12dfa9a3d65e7b4aeb6f27afc8f4280dccda2ba81b84d99817d012",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-06T05:18:42Z",
       "updated_at": "2026-12-06T05:18:42Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-gnu.tar.xz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 8822812,
       "digest": "sha256:be709ab42e7a480e49a03b327a12ef1bcf41052ed8aea68250d40cfb5f98601a",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-06T05:18:42Z",
       "updated_at": "2026-12-06T05:18:42Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-musl.tar.xz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 2417611,
       "digest": "sha256:0ce81814d89fae05806c64ac9d0db33e6729105cce5acecbe2bab33a4d701c53",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-06T05:18:43Z",
       "updated_at": "2026-12-06T05:18:43Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/source.tar.gz"
