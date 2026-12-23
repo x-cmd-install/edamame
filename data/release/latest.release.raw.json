@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:752f6f49ed1b4115a15b1fc0bada2751bcdd2969d7487d0ead8c0a603f6a20f3",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-06T05:18:41Z",
       "updated_at": "2026-12-06T05:18:42Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-pc-windows-msvc.zip.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8552900,
       "digest": "sha256:033ec1f46e0f0adcc5807fbb2b50c81ec334a68532530fc65d64b85fc42b3204",
-      "download_count": 118,
+      "download_count": 123,
       "created_at": "2026-12-06T05:18:42Z",
       "updated_at": "2026-12-06T05:18:42Z",
       "browser_download_url": "https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-unknown-linux-gnu.tar.xz"
